@@ -1,5 +1,7 @@
 # IDX Quant Dashboard — Live Multi-Factor Screener & Swing v3 (ATR) Lab
 
+> **Live Demo:** [Buka IDX Quant Dashboard](https://idx-quant-dashboard-raqmz4n6at6yizv4begd68.streamlit.app/)
+
 An interactive web application built with **Streamlit**, **Plotly**, and **PostgreSQL (Neon Serverless)** for Indonesia Stock Exchange (IDX / LQ45) quantitative research. This is **Project #3** in a decoupled 3-part Quant Developer portfolio:
 
 1. **Project #1 ([idx-lq45-quant-etl](https://github.com/doranthes/idx-lq45-quant-etl)):** Automated cloud ETL pipeline (GitHub Actions -> Neon PostgreSQL).
